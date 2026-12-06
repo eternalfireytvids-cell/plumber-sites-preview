@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-  <div class="demo-banner" role="note">Demo site: fictional business. Not a real company; all names, details and phone numbers are made up.</div>
+  <div class="demo-banner" id="page-top" role="note">Demo site: fictional business. Not a real company; all names, details and phone numbers are made up.</div>
   <a class="skip-link" href="#main">Skip to main content</a>
   <header class="site-header">
     <div class="container header-inner">
@@ -19,9 +19,9 @@
         <li><a href="../index.html#services">Services</a></li>
         <li><a href="../index.html#areas">Areas</a></li>
         <li><a href="sampleton.html">Sampleton</a></li>
-        <li><a href="demoville.html">Demoville</a></li>
-        <li><a href="../index.html#quote">Get a quote</a></li>
-        <li><a class="btn nav-cta" href="tel:+15550100" style="padding:.5rem 1rem;color:#fff">Call 555-0100</a></li>
+        <li><a href="demoville.html" aria-current="page">Demoville</a></li>
+        <li><a href="#quote">Quote preview</a></li>
+        <li><span class="sample-phone">Sample phone: 555-0100</span></li>
       </ul></nav>
     </div>
   </header>
@@ -29,7 +29,7 @@
     <section id="top" class="hero"><div class="container">
       <h1>Plumber in Demoville</h1>
       <p class="lead">Demoville is mostly newer estates and a busy shopping strip. Our work there leans toward bathroom and kitchen plumbing, appliance connections and low water pressure.</p>
-      <p class="cta-row"><a class="btn" href="tel:+15550100">Call 555-0100</a><a class="btn btn-alt" href="mailto:demo@example.com?subject=Quote%20request%3A%20Demoville&body=Name%3A%0APhone%3A%0ASuburb%20or%20postcode%3A%0AWhat%20is%20the%20problem%3F%0AWhen%20did%20it%20start%3F%0ABest%20time%20to%20call%3A%0A(Attach%20a%20photo%20if%20you%20can.)">Request a quote</a></p>
+      <p class="cta-row"><span class="sample-phone">Sample phone: 555-0100</span><a class="btn btn-alt" href="#quote">See the quote preview</a></p>
     </div></section>
     <section class="alt" aria-labelledby="often-h"><div class="container">
       <h2 id="often-h">What we often fix in Demoville</h2>
@@ -37,16 +37,22 @@
     </div></section>
     <section aria-labelledby="getting-h"><div class="container">
       <h2 id="getting-h">Getting to you</h2><p>Demoville jobs are usually booked for the next working day, with urgent leaks handled sooner. Estate streets are easy to park on, so we arrive in the window we agree with you.</p>
-      <h2>Local question</h2><h3>Can you connect a new appliance I bought online?</h3><p>Yes. Tell us the make and model when you request your quote and we will bring the right fittings, so the connection is leak-free.</p>
+      <h2>Local question</h2><h3>Can you connect a new appliance I bought online?</h3><p>Yes. On a real site you would give the make and model when you request a quote, so the right fittings are brought and the connection is leak-free.</p>
       <p class="note">Demo site: the local details above are invented for this fictional business.</p>
-      <p class="cta-row"><a class="btn" href="tel:+15550100">Call 555-0100</a><a class="btn btn-alt" href="../index.html#quote">Request a quote</a></p>
+      <p class="cta-row"><span class="sample-phone">Sample phone: 555-0100</span><a class="btn btn-alt" href="#quote">See the quote preview</a></p>
+    </div></section>
+    <section id="quote" class="alt" aria-labelledby="quote-h"><div class="container">
+      <h2 id="quote-h">Quote request preview (sample)</h2>
+      <p>This shows how a quote request works on a real plumber's website. The button opens a sample email draft in your email app, filled with made-up details. This demo does not send, receive or store anything.</p>
+      <p class="cta-row"><a class="btn" href="mailto:demo@example.com?subject=Sample%20quote%20request%20(demo)&body=SAMPLE%20quote%20request%20(demo%2C%20fictional%20business)%0D%0A%0D%0AName%3A%20Sample%20Customer%0D%0ASuburb%3A%20Demoville%20(sample)%0D%0AProblem%3A%20dripping%20kitchen%20tap%20(sample)%0D%0AStarted%3A%20last%20week%20(sample)">Open sample email draft</a><span class="sample-phone">Sample phone: 555-0100 (not a real number)</span></p>
+      <p class="note">Demo site: the business, phone number and email address are fictional.</p>
+      <p><strong>Not a real business.</strong> In a real emergency, contact a real local plumber or your local emergency services.</p>
     </div></section>
   </main>
   <footer class="site-footer"><div class="container">
     <p>&copy; 2026 Meadowbrook Family Plumbing (fictional demo). Licence no. DEMO-0000 (fictional).</p>
-    <p id="privacy">Privacy: this site sets no cookies and uses no analytics or trackers. We only use your details to reply to your request.</p>
-    <p><a href="#top">Back to top</a></p>
+    <p id="privacy">Privacy: this site sets no cookies and uses no analytics or trackers. It collects no personal information. This is a demo.</p>
+    <p><a href="#page-top">Back to top</a></p>
   </div></footer>
-  <div class="sticky-call"><a href="tel:+15550100">Call 555-0100</a></div>
-</body>
+  </body>
 </html>

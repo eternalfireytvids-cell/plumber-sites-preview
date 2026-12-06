@@ -12,7 +12,7 @@
   --max: 64rem;
 }
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+html { scroll-behavior: smooth; scroll-padding-top: 1rem; }
 body { margin: 0; font-family: var(--font); color: var(--color-text); background: var(--color-bg); line-height: 1.6; }
 .container { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 var(--space); }
 section { padding: 3rem 0; }
@@ -21,11 +21,12 @@ h1 { font-size: clamp(1.9rem, 6vw, 3rem); line-height: 1.15; margin: 0 0 var(--s
 h2 { font-size: clamp(1.5rem, 4vw, 2rem); margin: 0 0 var(--space); }
 h3 { margin: 0 0 .5rem; }
 a { color: var(--color-accent-dark); }
-a:focus-visible, .btn:focus-visible { outline: 3px solid #f5a300; outline-offset: 2px; }
+a:focus-visible, .btn:focus-visible, summary:focus-visible { outline: 3px solid #111; outline-offset: 2px; box-shadow: 0 0 0 6px #fff; }
+.site-footer a:focus-visible { outline-color: #fff; box-shadow: 0 0 0 6px #000; }
 .skip-link { position: absolute; left: -999px; top: 0; background: #000; color: #fff; padding: .75rem 1rem; z-index: 10; }
 .skip-link:focus { left: 0; }
 
-.site-header { position: sticky; top: 0; background: var(--color-bg); border-bottom: 1px solid #d9deea; z-index: 5; }
+.site-header { position: relative; background: var(--color-bg); border-bottom: 1px solid #d9deea; z-index: 5; }
 .header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem 1rem; padding-top: .5rem; padding-bottom: .5rem; }
 .brand { font-weight: 700; font-size: 1.15rem; color: var(--color-text); text-decoration: none; }
 .nav-list { list-style: none; display: flex; flex-wrap: wrap; gap: 0 .25rem; margin: 0; padding: 0; }
@@ -64,3 +65,6 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid #f5a300; outline-offset
 /* Preview additions */
 .demo-banner{background:#fff3bf;color:#3d2e00;text-align:center;padding:.6rem 1rem;font-weight:600;border-bottom:2px solid #c9a100}
 .btn-static{cursor:default}
+.btn-static{cursor:default}
+.grid-2{display:grid;gap:var(--space)}
+@media (min-width:40rem){.grid.grid-2,.grid-4.grid-2,.grid-2{grid-template-columns:repeat(2,1fr)}}
